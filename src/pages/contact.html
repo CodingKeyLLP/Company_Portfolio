@@ -1,0 +1,62 @@
+<!-- ---
+title: Contact Us | Coding Key LLP, Mangaluru
+description: Get in touch with Coding Key LLP for cybersecurity, AI, software development, managed IT services or training. NAIN Center, Sahyadri College, Adyar, Mangaluru. +91 88613 61233.
+path: /contact.html
+nav: contact
+priority: 0.8
+--- -->
+<section class="sec page-hero">
+  <div class="rail">
+    <div class="crumb"><a href="index.html">index</a> / contact</div>
+    <h1>Contact</h1>
+    <p class="lead">Tell us about your project, a security concern or your training needs. We'll respond with clear next steps, with no obligation.</p>
+  </div>
+</section>
+
+<section class="sec flush">
+  <div class="rail contact-grid">
+    <div>
+      <span class="label"><span class="idx">01</span> Enquiry</span>
+      <form class="form" action="contact.php" method="post" data-contact-form novalidate>
+        <div class="form-row">
+          <div class="field"><label for="cf-name">Full name <span class="req">*</span></label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100"></div>
+          <div class="field"><label for="cf-email">Email <span class="req">*</span></label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="150"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="cf-phone">Phone</label><input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="30"></div>
+          <div class="field"><label for="cf-company">Organisation</label><input id="cf-company" name="company" type="text" autocomplete="organization" maxlength="120"></div>
+        </div>
+        <div class="field">
+          <label for="cf-service">Service <span class="req">*</span></label>
+          <select id="cf-service" name="service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option value="cybersecurity">Cybersecurity / Penetration testing</option>
+            <option value="ai">AI &amp; Machine Learning</option>
+            <option value="software">Software / App development</option>
+            <option value="managed-it">Managed IT services</option>
+            <option value="training">Training / Internships</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="field"><label for="cf-message">Message <span class="req">*</span></label><textarea id="cf-message" name="message" required minlength="10" maxlength="4000" placeholder="Goals, timeline and anything else we should know."></textarea></div>
+        <div class="hp-field" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="_t" value="">
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <div class="btn-row"><button class="btn btn-primary" type="submit"><span>Send message</span> {{icon:arrow}}</button></div>
+        <p class="form-note">Your details are used only to respond to your enquiry. Prefer email? <a href="mailto:codingkeyllp@gmail.com">codingkeyllp@gmail.com</a></p>
+      </form>
+    </div>
+    <div>
+      <span class="label"><span class="idx">02</span> Direct</span>
+      <dl class="kv mt">
+        <div><dt>Email</dt><dd><a href="mailto:codingkeyllp@gmail.com">codingkeyllp@gmail.com</a></dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+918861361233">+91 88613 61233</a></dd></div>
+        <div><dt>Office</dt><dd>NAIN Center, Ground Floor<br>Sahyadri College of Engineering &amp; Management<br>Sahyadri Campus, Adyar<br>Mangaluru, Karnataka, India</dd></div>
+      </dl>
+      <div class="map-frame">
+        <iframe title="Map: Sahyadri College of Engineering & Management, Adyar, Mangaluru" src="https://www.google.com/maps?q=Sahyadri+College+of+Engineering+%26+Management,+Adyar,+Mangaluru&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <p class="form-note mt"><a class="link" href="https://maps.google.com/?q=Sahyadri+College+of+Engineering+%26+Management,+Adyar,+Mangaluru" target="_blank" rel="noopener">Open in Google Maps {{icon:arrow}}</a></p>
+    </div>
+  </div>
+</section>
